@@ -19,6 +19,10 @@ There is no decimal point.
 
 Data is shifted into the 74HC595 and appears on its outputs when the latch goes high. Each output drives one ULN2003A channel, which sinks current through one segment. A `1` bit turns a segment on. Segments are driven statically, so no multiplexing is needed.
 
+## Schematic
+
+![Schematic of the 7 segment LED display](7-SEGMENT-LED-BASED-SPI-DISPLAY-USING-74HC595-SCHEMATIC.png)
+
 ## Connectors
 
 J1 (input) and J2 (output) are 6-pin, 2.54 mm headers.
@@ -94,7 +98,7 @@ For chained boards, send one byte per board before raising the latch. The first 
 | 35 | D1–D35 | 5 mm LED |
 | 7 | R1–R7 | 100 Ω axial resistor |
 | 1 | U1 | 74HC595, DIP-16 |
-| 1 | U2 (U3 in the schematic) | ULN2003A, DIP-16 |
+| 1 | U2 | ULN2003A, DIP-16 |
 | 2 | J1, J2 | 1×6 pin header, 2.54 mm |
 
 ### Choosing LEDs
