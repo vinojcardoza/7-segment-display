@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security or safety problem
+    url: https://github.com/vinojcardoza/7-segment-display/security/advisories/new
+    about: Please report these privately rather than in a public issue.

@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an improvement to the design or documentation.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to change?
+      description: Describe the improvement and the problem it solves.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any other approaches you thought about.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Sketches, part numbers, links or anything else that helps.

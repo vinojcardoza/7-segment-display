@@ -109,6 +109,22 @@ Five LEDs in series must fit within the 12 V supply, less roughly 1 V dropped by
 
 Open `7Segment - 140mm x 60mm/7Segment.kicad_pro` in KiCad 7 or later. Gerber files are not included in the repository; generate them from the PCB editor with **File → Fabrication Outputs**.
 
+## Contributing
+
+Bug reports, fixes and build reports are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). To report a safety or security problem privately, see [SECURITY.md](SECURITY.md).
+
 ## Author
 
 Designed by Vinoj Cardoza.
+
+## License
+
+Copyright Vinoj Cardoza 2023.
+
+This source describes Open Hardware and is licensed under the CERN-OHL-S v2. You may redistribute and modify this source and make products using it under the terms of the [CERN-OHL-S v2](LICENSE).
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable conditions.
+
+Source location: https://github.com/vinojcardoza/7-segment-display
+
+As per CERN-OHL-S v2 section 4, should you produce hardware based on this source, you must where practicable maintain the Source Location visible on the external case of the product, or in its documentation.

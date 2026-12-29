@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a problem with the schematic, PCB layout or documentation.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report a problem. Please fill in as much as you can.
+  - type: input
+    id: version
+    attributes:
+      label: Board version
+      description: The version on the silkscreen or in the README.
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Schematic
+        - PCB layout
+        - Bill of materials
+        - Documentation / README
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: Wiring, supply voltages, LEDs used, and the code that drives the board, if relevant.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Photos, screenshots or measurements
+      description: Drag images here. Photos of the board or screenshots from KiCad help a lot.
